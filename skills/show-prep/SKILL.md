@@ -52,4 +52,4 @@ For a new show or redesign, run this interview during prep. Reuse answers alread
 
 ## First use
 
-Invoke with `$show-prep` in Codex or `/show-prep` in Claude Code. To install on a new host run `python3 scripts/register.py both` from the extracted skill. The optional library is separate. See [library setup](references/knowledge.md). On Windows substitute `py -3` for `python3`. These helpers use Python 3.10+ and the standard library. Console tools can use any runtime.
+Invoke with `$show-prep` in Codex or `/show-prep` in Claude Code. The optional library is separate. See [library setup](references/knowledge.md). On Windows substitute `py -3` for `python3`. These helpers use Python 3.10+ and the standard library. Console tools can use any runtime.
