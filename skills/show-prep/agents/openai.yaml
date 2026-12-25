@@ -1,0 +1,4 @@
+interface:
+  display_name: "Show Prep"
+  short_description: "Prepare mixer sessions and transfer shows across console brands"
+  default_prompt: "Use $show-prep to prepare or transfer a show for my console, review the layout and check the result."

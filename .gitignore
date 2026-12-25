@@ -1,0 +1,8 @@
+*
+!*/
+!README.md
+!.gitignore
+!skills/show-prep/SKILL.md
+!skills/show-prep/agents/openai.yaml
+!skills/show-prep/references/*.md
+!skills/show-prep/scripts/*.py
