@@ -4,7 +4,7 @@ An agent skill for live audio engineers. Start with a rider, a stage plot or an 
 
 ## Install
 
-Use a machine with Git, Node.js and access to this private repository. Authenticate Git for GitHub first. Run this command on the machine that runs the agent.
+Install Git and Node.js on the machine that runs the agent. The public skill requires no GitHub account or access token. Run this command there.
 
 ```sh
 npx skills add hershido/show-prep --skill show-prep -g -a codex claude-code -y
